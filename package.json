@@ -1,0 +1,12 @@
+{
+  "name": "rei-analyzer-launcher",
+  "version": "0.1.0",
+  "description": "REI Analyzer Launcher - entry point for all property-type analyzers",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
